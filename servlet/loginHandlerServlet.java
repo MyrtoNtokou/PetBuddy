@@ -32,7 +32,15 @@ public class loginHandlerServlet extends HttpServlet {
             if ("register".equals(action)) {
                 User newUser = new User();
                 String spParam = request.getParameter("sitterProfile");
-                int sitterProfile = (spParam != null) ? Integer.parseInt(spParam) : 0;
+                int sitterProfile = 0;
+                if (spParam != null && !spParam.trim().isEmpty()) {
+                    try {
+                        sitterProfile = Integer.parseInt(spParam.trim());
+                    } catch (NumberFormatException e) {
+                        //default sitterProfile remains 1 if parsing fails
+                        sitterProfile = 1;
+                    }
+                }
                 String firstName = request.getParameter("firstName");
                 String lastName = request.getParameter("lastName");
                 String fullName = ((firstName != null ? firstName.trim() : "") + " " +
@@ -48,8 +56,15 @@ public class loginHandlerServlet extends HttpServlet {
                 newUser.setBio(request.getParameter("bio"));
 
 				String expParam = request.getParameter("experience");
-				double exp = (expParam != null) ? Double.parseDouble(expParam) : 0.0;
-				newUser.setExperience(exp);
+                double experience = 0.0;
+                if (expParam != null && !expParam.trim().isEmpty()) {
+                    try {
+                        experience = Double.parseDouble(expParam.trim());
+                    } catch (NumberFormatException e) {
+                        experience = 0.0;
+                    }
+                }
+                newUser.setExperience(experience);
                 register(newUser);
                 response.sendRedirect("../PetBuddy/jsp/login.jsp?registered=1");
             } else {

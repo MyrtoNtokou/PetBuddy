@@ -260,8 +260,10 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="signup-sitter-profile">Προφίλ Sitter</label>
-                            <textarea id="signup-sitter-profile" name="sitterProfile" rows="2" placeholder="Λίγα λόγια για τη φροντίδα που προσφέρεις..."></textarea>
+                            <select name="sitterProfile">
+                                <option value="0">Όχι, αναζητώ μόνο φροντίδα (Ιδιοκτήτης)</option>
+                                <option value="1">Ναι, θέλω να προσφέρω υπηρεσίες Pet Sitter</option>
+                            </select>
                         </div>
 
                         <div class="form-group">
