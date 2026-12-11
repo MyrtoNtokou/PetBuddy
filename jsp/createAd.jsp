@@ -135,13 +135,13 @@
 </head>
 <body>
     <header>
-        <a href="<%= request.getContextPath() %>/jsp/browse.jsp" class="logo">
+        <a href="<%= request.getContextPath() %>/PetBuddy/jsp/browse.jsp" class="logo">
             <span class="material-symbols-outlined">pets</span>
             <span>PetBuddy</span>
         </a>
 
         <nav>
-            <a href="<%= request.getContextPath() %>/jsp/browse.jsp" class="nav-link">
+            <a href="<%= request.getContextPath() %>/PetBuddy/jsp/browse.jsp" class="nav-link">
                 <span class="material-symbols-outlined">search</span>
                 <span>Αγγελίες</span>
             </a>
@@ -151,26 +151,26 @@
                 <span>Νέα Αγγελία</span>
             </a>
 
-            <a href="<%= request.getContextPath() %>/jsp/applications.jsp" class="nav-link">
+            <a href="<%= request.getContextPath() %>/PetBuddy/jsp/applications.jsp" class="nav-link">
                 <span class="material-symbols-outlined">mail</span>
                 <span>Inbox</span>
             </a>
         </nav>
 
         <div class="profile-container">
-            <a href="<%= request.getContextPath() %>/jsp/profile.jsp" class="profile-btn" title="Λογαριασμός">
+            <a href="<%= request.getContextPath() %>/PetBuddy/jsp/profile.jsp" class="profile-btn" title="Λογαριασμός">
                 <span class="material-symbols-outlined">account_circle</span>
             </a>
 
             <div class="profile-dropdown">
-                <a href="<%= request.getContextPath() %>/jsp/profile.jsp">
+                <a href="<%= request.getContextPath() %>/PetBuddy/jsp/profile.jsp">
                     <span class="material-symbols-outlined" style="font-size: 1.15rem;">person</span>
                     <span>Το προφίλ μου</span>
                 </a>
 
                 <div class="dropdown-divider"></div>
 
-                <a href="<%= request.getContextPath() %>/jsp/login.jsp" class="logout-link">
+                <a href="<%= request.getContextPath() %>/PetBuddy/jsp/login.jsp" class="logout-link">
                     <span class="material-symbols-outlined" style="font-size: 1.15rem;">logout</span>
                     <span>Αποσύνδεση</span>
                 </a>

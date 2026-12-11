@@ -47,19 +47,19 @@
 <!-- Header -->
     <header>
         <!-- Logo -->
-        <a href="browser.html" class="logo">
+        <a href="browse.jsp" class="logo">
             <span class="material-symbols-outlined">pets</span>
             <span>PetBuddy</span>
         </a>
 
         <!-- Main Menu -->
         <nav>
-            <a href="browser.jsp" class="nav-link active">
+            <a href="browse.jsp" class="nav-link active">
                 <span class="material-symbols-outlined">search</span>
                 <span>Αγγελίες</span>
             </a>
 
-            <a href="create-ad.jsp" class="nav-link">
+            <a href="createAd.jsp" class="nav-link">
                 <span class="material-symbols-outlined">add_circle</span>
                 <span>Νέα Αγγελία</span>
             </a>
