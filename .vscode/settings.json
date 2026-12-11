@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "/Users/myrtontk/Downloads/PetBuddy/lib/mysql-connector-java-5.0.7-bin.jar",
+        "/Users/myrtontk/Downloads/PetBuddy/lib/servlet-api.jar"
+    ]
+}
