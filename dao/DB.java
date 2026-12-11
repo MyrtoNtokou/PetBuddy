@@ -44,7 +44,8 @@ public class DB {
 		try {
 
 			con = DriverManager.getConnection("jdbc:mysql://" 
-				+ dbServer + ":" + dbServerPort + "/" + dbName, dbusername, dbpassword);
+				+ dbServer + ":" + dbServerPort + "/" + dbName 
+				+ "?useUnicode=true&characterEncoding=UTF-8", dbusername, dbpassword);
 
 			// Step 3 -> returns the connection object
 			return con;
