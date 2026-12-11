@@ -15,4 +15,14 @@
         <url-pattern>/servlet/servlet.loginHandlerServlet</url-pattern>
     </servlet-mapping>
 
+    <servlet>
+        <servlet-name>AdServlet</servlet-name>
+        <servlet-class>servlet.AdServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdServlet</servlet-name>
+        <url-pattern>/servlet/AdServlet</url-pattern>
+    </servlet-mapping>
+
 </web-app>
