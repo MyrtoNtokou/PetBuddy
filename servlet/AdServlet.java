@@ -1,7 +1,7 @@
 package servlet;
 
-import dao.Ad;
-import dao.DB;
+import dao.DB;  
+import model.Ad;
 import model.Pet;
 import model.User;
 
