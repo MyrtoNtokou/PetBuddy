@@ -172,7 +172,7 @@
                 <span>Αγγελίες</span>
             </a>
 
-            <a href="../servlet/servlet.AdServlet" class="nav-link">
+            <a href="createAd.jsp" class="nav-link">
                 <span class="material-symbols-outlined">add_circle</span>
                 <span>Νέα Αγγελία</span>
             </a>
