@@ -317,7 +317,7 @@
 
                 <!-- 6. Price and Booking -->
                 <% if (!isOwnAd) { %>
-                    <form action="../servlet/servlet.ApplicationServlet" method="post" style="border-top: 1px solid var(--secondary-color); padding-top: var(--spacing-md); display: flex; justify-content: flex-end; align-items: center; gap: var(--spacing-md); flex-wrap: wrap;">
+                    <form action="#" method="post" style="border-top: 1px solid var(--secondary-color); padding-top: var(--spacing-md); display: flex; justify-content: flex-end; align-items: center; gap: var(--spacing-md); flex-wrap: wrap;">
                         <input type="hidden" name="ad_id" value="<%= adId %>">
                         <div style="display: flex; align-items: center; gap: 8px;">
                             <label for="price-offer" style="margin-bottom: 0;">Τιμή (€):</label>
