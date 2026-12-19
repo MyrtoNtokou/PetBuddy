@@ -129,7 +129,7 @@
                 <div class="dropdown-divider"></div>
 
                 <!-- 2. Logout -->
-                <a href="logout.jsp" class="logout-link">
+                <a href="login.jsp" class="logout-link">
                     <span class="material-symbols-outlined" style="font-size: 1.15rem;">logout</span>
                     <span>Αποσύνδεση</span>
                 </a>
