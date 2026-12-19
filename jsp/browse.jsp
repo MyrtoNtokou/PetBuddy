@@ -241,7 +241,7 @@
     </main>
 
     <footer class="footer" style="text-align:center; padding:18px;">
-        <p>PetBuddy &copy; 2026 — Πλατφόρμα Φροντίδας & Φιλοξενίας Κατοικιδίων</p>
+        <p>&copy; 2026 PetBuddy</p>
     </footer>
 
     <script>
